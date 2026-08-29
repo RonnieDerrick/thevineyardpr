@@ -21,6 +21,11 @@ export const metadata: Metadata = {
   title: "Vineyard PR Firm | Growing Brands With Purpose",
   description:
     "Vineyard PR Firm is a Kenya-based boutique public relations and digital reputation agency helping SMEs, founders, and public-facing professionals build trust, manage reputation, and grow sustainably.",
+  icons: {
+    icon: "/VineyardPR%20Logo.png",
+    shortcut: "/VineyardPR%20Logo.png",
+    apple: "/VineyardPR%20Logo.png",
+  },
 };
 
 export default function RootLayout({
